@@ -25,8 +25,8 @@ This project provides an English localization of selected text and graphical ass
 You will need:
 
 - A legally obtained copy of *Metal Fight Beyblade* to dump the ROM.
+  (CRC32 for the ROM is 3ab84c9e)
 - A compatible Nintendo DS modding environment or emulator.
-- A backup of your original game files.
 
 ### WARNING : The game use stylus in BeyBattles, and is very hard to play on emulators !
 
