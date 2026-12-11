@@ -28,12 +28,12 @@ You will need:
 - A compatible Nintendo DS modding environment or emulator.
 - A backup of your original game files.
 
-### WARNING : The game use stylus in BeyBattles, and is very hard to play on emulators !###
+### WARNING : The game use stylus in BeyBattles, and is very hard to play on emulators !
 
 ### Installation Steps
 
-1. Download the latest patch from the [Releases]((https://github.com/gingka8233/Metal-Fight-Beyblade-NDS-English-Patch/releases)) section.
-2. Patch your .nds ROM with a .bps patcher (like https://www.marcrobledo.com/RomPatcher.js/)
+1. Download the latest patch from the [Releases](https://github.com/gingka8233/Metal-Fight-Beyblade-NDS-English-Patch/releases) section.
+2. Patch your .nds ROM with a .bps patcher (like Game Patcher JS).
 3. Launch the game.
 
 I've tested the patch on both emulator and original hardware, both are functional.
